@@ -1,0 +1,24 @@
+id,week,type,platform,problem,link,tier,points,visible_from,active,notes
+W1-01,1,mandatory,LeetCode,Flood Fill,https://leetcode.com/problems/flood-fill/,Easy,1,2026-12-01,yes,
+W1-02,1,mandatory,LeetCode,Find if Path Exists in Graph,https://leetcode.com/problems/find-if-path-exists-in-graph/,Easy,1,2026-12-01,yes,
+W1-03,1,mandatory,LeetCode,Number of Islands,https://leetcode.com/problems/number-of-islands/,Easy,1,2026-12-01,yes,
+W1-04,1,mandatory,LeetCode,Max Area of Island,https://leetcode.com/problems/max-area-of-island/,Easy,1,2026-12-01,yes,
+W1-05,1,mandatory,CSES,Counting Rooms,https://cses.fi/problemset/task/1192/,Easy,1,2026-12-01,yes,
+W1-06,1,mandatory,CSES,Building Roads,https://cses.fi/problemset/task/1666/,Easy,1,2026-12-01,yes,
+W1-07,1,mandatory,CSES,Message Route,https://cses.fi/problemset/task/1667/,Easy,1,2026-12-01,yes,
+W1-08,1,mandatory,CSES,Labyrinth,https://cses.fi/problemset/task/1193/,Medium,2,2026-12-01,yes,
+W1-09,1,optional,CSES,Building Teams,https://cses.fi/problemset/task/1668/,Medium,2,2026-12-01,yes,
+W1-10,1,optional,CSES,Round Trip,https://cses.fi/problemset/task/1669/,Medium,2,2026-12-01,yes,
+W1-11,1,optional,CSES,Monsters,https://cses.fi/problemset/task/1194/,Hard,3,2026-12-01,yes,
+W1-12,1,optional,LeetCode,Rotting Oranges,https://leetcode.com/problems/rotting-oranges/,Medium,2,2026-12-01,yes,
+W1-13,1,optional,LeetCode,Is Graph Bipartite?,https://leetcode.com/problems/is-graph-bipartite/,Medium,2,2026-12-01,yes,
+W1-14,1,optional,Codeforces,Fox And Two Dots,https://codeforces.com/contest/510/problem/B,Medium,2,2026-12-01,yes,
+W1-15,1,optional,Codeforces,Kefa and Park,https://codeforces.com/contest/580/problem/C,Medium,2,2026-12-01,yes,
+W1-16,1,optional,Codeforces,Party,https://codeforces.com/contest/115/problem/A,Easy,1,2026-12-01,yes,
+W1-17,1,optional,Codeforces,Ice Cave,https://codeforces.com/contest/540/problem/C,Hard,3,2026-12-01,yes,
+W1-18,1,optional,LeetCode,Number of Provinces,https://leetcode.com/problems/number-of-provinces/,Medium,2,2026-12-01,yes,DSU bonus (plain DFS also works)
+W1-19,1,optional,LeetCode,Redundant Connection,https://leetcode.com/problems/redundant-connection/,Medium,2,2026-12-01,yes,DSU bonus
+W1-20,1,optional,LeetCode,Accounts Merge,https://leetcode.com/problems/accounts-merge/,Hard,3,2026-12-01,yes,DSU bonus
+W2-01,2,mandatory,CSES,Shortest Routes I,https://cses.fi/problemset/task/1671/,Medium,2,2026-12-15,yes,Placeholder row to test a locked week
+W3-01,3,mandatory,Deliverable,Held-Karp TSP solver,,Hard,5,2026-12-22,yes,Placeholder row to test hiding future weeks
+W4-01,4,mandatory,Deliverable,Simulated annealing solver,,Hard,5,2027-01-05,yes,Placeholder
